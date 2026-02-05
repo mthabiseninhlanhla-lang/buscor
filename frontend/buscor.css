@@ -1,0 +1,53 @@
+body {
+    font-family: Arial, sans-serif;
+    background: #7cc4be;
+    margin: 0;
+    padding: 0;
+}
+
+.container {
+    max-width: 400px;
+    background: rgb(8, 182, 235);
+    margin: 40px auto;
+    padding: 20px;
+    border-radius: 10px;
+}
+
+h2 {
+    text-align: center;
+    color: #003366;
+}
+
+input, select, button {
+    width: 100%;
+    padding: 10px;
+    margin-top: 10px;
+}
+
+button {
+    background: #014283;
+    color: white;
+    border: none;
+    cursor: pointer;
+}
+
+button:hover {
+    background: #0055aa;
+}
+
+.link {
+    text-align: center;
+    color: blue;
+    cursor: pointer;
+}
+
+.hidden {
+    display: none;
+}
+
+/* Mobile Friendly */
+@media (max-width: 600px) {
+    .container {
+        margin: 10px;
+    }
+}

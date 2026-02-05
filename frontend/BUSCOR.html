@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Buscor Online Ticketing System</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="buscor.css">
+</head>
+<body>
+
+<!-- REGISTER -->
+<div class="container" id="registerPage">
+    <h2>Register</h2>
+    <input id="regName" placeholder="Full Name">
+    <input id="regEmail" type="email" placeholder="Email">
+    <input id="regPassword" type="password" placeholder="Password">
+    <button onclick="register()">Register</button>
+    <p class="link" onclick="showLogin()">Already have an account? Login</p>
+</div>
+</div>
+
+<!-- LOGIN -->
+<div class="container hidden" id="loginPage">
+    <h2>Login</h2>
+    <input id="loginEmail" type="email" placeholder="Email">
+    <input id="loginPassword" type="password" placeholder="Password">
+    <button onclick="login()">Login</button>
+</div>
+
+<!-- DASHBOARD -->
+<div class="container hidden" id="dashboardPage">
+    <h2>Book Ticket</h2>
+
+    <select id="destination" onchange="showPrice()">
+        <option value="">Select Destination</option>
+        <option value="Johannesburg">Johannesburg</option>
+        <option value="Pretoria">Pretoria</option>
+        <option value="Polokwane">Polokwane</option>
+        <option value="Rustenburg">Rustenburg</option>
+        <option value="Nelspruit">Nelspruit</option>
+        <option value="Mataffine">Mataffine</option>
+        <option value="witbank">Witbank</option>
+    </select>
+
+    <p id="price"></p>
+
+    <label>Travel Date</label>
+    <input type="date" id="travelDate">
+
+    <label>Travel Time</label>
+    <input type="time" id="travelTime">
+
+    <button onclick="goToPayment()">Proceed to Payment</button>
+</div>
+
+<!-- PAYMENT -->
+<div class="container hidden" id="paymentPage">
+    <h2>Payment Simulation</h2>
+
+    <label>Payment Method</label>
+    <select id="paymentMethod">
+        <option>Debit Card</option>
+        <option>Credit Card</option>
+        <option>Mobile Money</option>
+    </select>
+
+    <button onclick="confirmPayment()">Pay Now</button>
+</div>
+
+<!-- RECEIPT -->
+<div class="container hidden" id="receiptPage">
+    <h2>Receipt</h2>
+    <p id="receiptDetails"></p>
+    <button onclick="logout()">Logout</button>
+</div>
+
+<script src="buscor.js"></script>
+</body>
+</html>
